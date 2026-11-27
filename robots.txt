@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jennaortegaback.github.io/sitemap.xml
